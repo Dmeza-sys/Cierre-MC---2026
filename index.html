@@ -211,6 +211,13 @@ h1, h2, h3 { font-family: 'Nunito', 'Segoe UI', Arial, sans-serif; }
 .dato-n { margin: 0; font-size: 52px; font-weight: 900; line-height: 1; color: var(--prof); }
 .dato-t { margin: 8px 0 0; font-size: 24px; font-weight: 700; line-height: 1.25; color: var(--losa); }
 
+/* ---------- Cuadro de honor: listado completo ---------- */
+.lista { position: absolute; top: 318px; left: 110px; width: 1700px; display: flex; justify-content: space-between; gap: 32px; align-items: flex-start; }
+.l-col { flex: 0 0 auto; display: flex; flex-direction: column; }
+.l-pais { margin: 14px 0 4px; font-size: 24px; font-weight: 900; line-height: 1.3; color: var(--verde); }
+.l-col .l-pais:first-child { margin-top: 0; }
+.l-nom { margin: 0; font-size: 24px; font-weight: 600; line-height: 1.3; color: var(--cafe); white-space: nowrap; }
+
 </style>
 </head>
 <body>
@@ -272,23 +279,23 @@ h1, h2, h3 { font-family: 'Nunito', 'Segoe UI', Arial, sans-serif; }
 <div class="s-quien ap d3"><p class="s-nombre">Equipo organizador</p><p class="s-rol">A quienes culminaron satisfactoriamente las 39 clases del máster</p></div>
 <aside>15 minutos. Leer el nombre de cada estudiante reconocido. Es el bloque más largo del acto: cuidar el tiempo.</aside>
 </section>
-<section data-n="6" id="honor-destacados">
+<section data-n="6" id="honor-lista-1">
 <img class="logos" src="assets/aliados-color.png" alt="Nestlé, Plan Nescafé, Jóvenes Caficultores y Fundación COHONDUCAFÉ">
 <p class="tag-der">Máster Curso en Caficultura 2026</p>
 <div class="c-ceja"><div class="ceja"><div class="trazo"></div><span>Cuadro de honor</span></div></div>
-<h2 class="c-titulo ap d1" style="width:1700px">Estudiantes con asistencia perfecta</h2>
-<div class="est-grid" style="top:380px">
-<div class="est ap d1"><div class="est-ini" style="animation-delay:0.15s"><p>AO</p></div><div><p class="est-nom">Ana Victoria Ortega Sequera</p><p class="est-pais">Venezuela</p><p class="est-chip">38 de 38 clases</p></div></div>
-<div class="est ap d2"><div class="est-ini" style="animation-delay:0.25s"><p>AH</p></div><div><p class="est-nom">Andrea Hernández González</p><p class="est-pais">México</p><p class="est-chip">38 de 38 clases</p></div></div>
-<div class="est ap d3"><div class="est-ini" style="animation-delay:0.35s"><p>AC</p></div><div><p class="est-nom">Angel Alberto Cieza Siancas</p><p class="est-pais">Perú</p><p class="est-chip">38 de 38 clases</p></div></div>
-<div class="est ap d4"><div class="est-ini" style="animation-delay:0.45s"><p>JG</p></div><div><p class="est-nom">Johane Gaspard</p><p class="est-pais">Haití</p><p class="est-chip">38 de 38 clases</p></div></div>
-<div class="est ap d5"><div class="est-ini" style="animation-delay:0.55s"><p>KR</p></div><div><p class="est-nom">Karen Esmeralda Rivera Vásquez</p><p class="est-pais">Honduras</p><p class="est-chip">38 de 38 clases</p></div></div>
-<div class="est ap d6"><div class="est-ini" style="animation-delay:0.65s"><p>DP</p></div><div><p class="est-nom">Daniel Porras Pico</p><p class="est-pais">Colombia</p><p class="est-chip">38 de 38 clases</p></div></div>
-</div>
-<p class="est-nota ap d6" style="top:880px">Seis de los 61 estudiantes que no faltaron a ninguna clase, desde Haití hasta Perú.</p>
-<aside>Ejemplos tomados de la hoja “Cuadro de Honor” (corte a 38 clases impartidas). Todos tienen 38 de 38 clases.</aside>
+<h2 class="c-titulo ap d1" style="width:1700px">Nuestros 107 estudiantes de honor</h2>
+<div class="lista"><div class="l-col ap d1"><p class="l-pais">Honduras · 34</p><p class="l-nom">Antonio Alvarez</p><p class="l-nom">Carlos Javier Espinoza</p><p class="l-nom">Cesar Agusto Reyes Reyes</p><p class="l-nom">Clarisa Maria Mendoza Urbina</p><p class="l-nom">Cristian Ariel Mateo López</p><p class="l-nom">Daniela María Martinez Banegas</p><p class="l-nom">Eduar Mackdiel Lopez Lopez</p><p class="l-nom">Edwin Edgardo Inestroza Bardales</p><p class="l-nom">Enrique David Murillo Chang</p><p class="l-nom">Erick Orlando Zuniga Urbina</p><p class="l-nom">Fernando Mendez</p><p class="l-nom">Gabriela Alejandra Zelaya Andino</p><p class="l-nom">Gabriela Nicolé De Marié Meza Portillo</p><p class="l-nom">Hugo Jamill García Santos</p><p class="l-nom">Iris Miramar Aguilar Ortiz</p><p class="l-nom">Ivany Suazo Palomo</p><p class="l-nom">Jeimy Judith Rivas Amaya</p><p class="l-nom">Jorge Ever Pineda Gamez</p></div><div class="l-col ap d2"><p class="l-pais">Honduras (cont.)</p><p class="l-nom">José Adolfo Burgos Suazo</p><p class="l-nom">Jose Daniel Hernández Arauz</p><p class="l-nom">Julio Cesar Chinchilla Sorto</p><p class="l-nom">Karen Esmeralda Rivera Vásquez</p><p class="l-nom">Karla Judith Castellón Vallecillo</p><p class="l-nom">Kevin Antonio Maradiaga Herrera</p><p class="l-nom">Leonardo Javier Salinas Medina</p><p class="l-nom">Luis Abelardo Martínez Valenzuela</p><p class="l-nom">Luis Alfredo Pacheco Garcia</p><p class="l-nom">Marcos Elí Sorto Díaz</p><p class="l-nom">Roberto Carlos Torres</p><p class="l-nom">Siria Alejandra Leiva Yanez</p><p class="l-nom">Tania Paola Pérez Martínez</p><p class="l-nom">Tony Javier Montejo Escobar</p><p class="l-nom">Vivianne Vanessa Cardenas Pineda</p><p class="l-nom">Yimy Noé Portillo Urquia</p></div><div class="l-col ap d3"><p class="l-pais">Colombia · 16</p><p class="l-nom">Alberto Cardona Duque</p><p class="l-nom">Alexander Gutiérrez A</p><p class="l-nom">Daniel Porras Pico</p><p class="l-nom">Diana Debora Leon Infante</p><p class="l-nom">Ery Maryury Herrera Londoño</p><p class="l-nom">Fanny Hernández Mosquera</p><p class="l-nom">Gloria Mercedes Galvis Vallejo</p><p class="l-nom">Godofredo Mateus Ariza</p><p class="l-nom">Helmann Johann Sánchez Parra</p><p class="l-nom">Humberto Salazar Sanabria</p><p class="l-nom">Jimmy Alejandro Hernández Chilito</p><p class="l-nom">Joel Pinto Ayala</p><p class="l-nom">José Leonardo Acosta Castellanos</p><p class="l-nom">Mayra Cristina Montoya Gonzalez</p><p class="l-nom">Mery Hernández Mosquera</p><p class="l-nom">Wilder Humberto Marín Gómez</p></div><div class="l-col ap d4"><p class="l-pais">Venezuela · 13</p><p class="l-nom">Ana Victoria Ortega Sequera</p><p class="l-nom">Denis Rogelia Melendez Palacios</p><p class="l-nom">Edimer José Olmos Pérez</p><p class="l-nom">Elimar Johana Garcia</p><p class="l-nom">Indira Guillen</p><p class="l-nom">Ing. Rafael José Santiago Molina</p><p class="l-nom">Isabel Cristina Rodríguez Ayo</p><p class="l-nom">Javier José Álvarez Aguiar</p><p class="l-nom">Lenny Rosmelly Chacón Ramírez</p><p class="l-nom">Lizmar Jose Juarez Torres</p><p class="l-nom">Mariela Karely Rondón Cardoza</p><p class="l-nom">Mildred Mariely Rivas Araujo</p><p class="l-nom">Rosmira Sánchez</p><p class="l-pais">Nicaragua · 9</p><p class="l-nom">Alfonso José Suárez González</p><p class="l-nom">Esnayder Eliezer Díaz Hernández</p><p class="l-nom">Hamilton Noel Martínez Espinoza</p></div></div>
+<aside>Listado completo del cuadro de honor (parte 1 de 2), agrupado por país y en orden alfabético. Fuente: hoja Cuadro de Honor.</aside>
 </section>
-<section data-n="7" id="honor-cifras">
+<section data-n="7" id="honor-lista-2">
+<img class="logos" src="assets/aliados-color.png" alt="Nestlé, Plan Nescafé, Jóvenes Caficultores y Fundación COHONDUCAFÉ">
+<p class="tag-der">Máster Curso en Caficultura 2026</p>
+<div class="c-ceja"><div class="ceja"><div class="trazo"></div><span>Cuadro de honor</span></div></div>
+<h2 class="c-titulo ap d1" style="width:1700px">Nuestros 107 estudiantes de honor</h2>
+<div class="lista"><div class="l-col ap d1"><p class="l-pais">Nicaragua (cont.)</p><p class="l-nom">Hellen Nazareth Gadea Rivera</p><p class="l-nom">Idania Camila García Suazo</p><p class="l-nom">Jonathan Horacio Quintanilla Rubio</p><p class="l-nom">Lizeth Del Carmen Zeledón López</p><p class="l-nom">Nohelia Lariza Talavera Martinez</p><p class="l-nom">Winston Leiner Talavera Gutiérrez</p><p class="l-pais">Bolivia · 6</p><p class="l-nom">Arlheniz Larico Condori</p><p class="l-nom">Claudia Condori Loreño</p><p class="l-nom">Elvis Figles Otmar Gutierrez</p><p class="l-nom">Ing. Marcos Marcelo Quiroga Alvarez</p><p class="l-nom">Meidert Mosqueira Oliver</p><p class="l-nom">Mirtha Esmeralda Cala Noza</p><p class="l-pais">Ecuador · 6</p><p class="l-nom">Francisco Fabian Ramirez Conza</p><p class="l-nom">Ing. Giovanny Salinas</p><p class="l-nom">Jhandry Michael Salinas Patiño</p></div><div class="l-col ap d2"><p class="l-pais">Ecuador (cont.)</p><p class="l-nom">Judith Esterfilia Aguilar Chamba</p><p class="l-nom">Keneth Mauricio Robles Sotomayor</p><p class="l-nom">Lilibeth Stefania González Guaranda</p><p class="l-pais">El Salvador · 6</p><p class="l-nom">Estela Del Carmen Mixco</p><p class="l-nom">Jonatan Nehemías García Ramos</p><p class="l-nom">Juan Carlos Marquez Gonzalez</p><p class="l-nom">Laura Del Rosario Carranza</p><p class="l-nom">Nubia Ruth Chávez De Alberto</p><p class="l-nom">Zenayda Liseth Carranza Cortez</p><p class="l-pais">Perú · 5</p><p class="l-nom">Alexander Lopez Cordova</p><p class="l-nom">Angel Alberto Cieza Siancas</p><p class="l-nom">Jhony Cristian</p><p class="l-nom">Martha Llanca López</p><p class="l-nom">Renelmo Peña Abad</p></div><div class="l-col ap d3"><p class="l-pais">Costa Rica · 4</p><p class="l-nom">Kattia Zúñiga Carranza</p><p class="l-nom">Maria Auxiliadora Valverde Abarca</p><p class="l-nom">María Elena Gutiérrez Montiel</p><p class="l-nom">Maurilio Vargas Mora</p><p class="l-pais">Guatemala · 2</p><p class="l-nom">Oscar Mauricio Rojas Palacios</p><p class="l-nom">Rita Yaquelin Solis Alvarez</p><p class="l-pais">República Dominicana · 2</p><p class="l-nom">Alejandrino Encarnación Dotel</p><p class="l-nom">Lemis Adalberto Reynoso Valdez</p><p class="l-pais">Belice · 1</p><p class="l-nom">Hassan Sajia</p><p class="l-pais">Haití · 1</p><p class="l-nom">Johane Gaspard</p></div><div class="l-col ap d4"><p class="l-pais">México · 1</p><p class="l-nom">Andrea Hernández González</p><p class="l-pais">Panamá · 1</p><p class="l-nom">Izi Rojas</p></div></div>
+<aside>Listado completo del cuadro de honor (parte 2 de 2).</aside>
+</section>
+<section data-n="8" id="honor-cifras">
 <img class="logos" src="assets/aliados-color.png" alt="Nestlé, Plan Nescafé, Jóvenes Caficultores y Fundación COHONDUCAFÉ">
 <p class="tag-der">Máster Curso en Caficultura 2026</p>
 <div class="c-ceja"><div class="ceja"><div class="trazo"></div><span>Cuadro de honor en cifras</span></div></div>
@@ -307,7 +314,7 @@ h1, h2, h3 { font-family: 'Nunito', 'Segoe UI', Arial, sans-serif; }
 </div>
 <aside>Fuente: “Master course en caficultura 2026 (respuestas)”, hojas Cuadro de Honor y Asistencia validada; corte a 38 clases impartidas, mínimo 37 para el cuadro. Otros 7 países: Costa Rica 4, República Dominicana 2, Guatemala 2, México 1, Panamá 1, Haití 1 y Belice 1. Hombres 56, mujeres 50. Cada clase se dio en dos horarios (2:00 y 6:00 p. m.).</aside>
 </section>
-<section data-n="8" id="video" class="osc">
+<section data-n="9" id="video" class="osc">
 <div class="aros" style="top:250px;left:1240px"><div class="aro"></div><div class="aro b"></div><div class="aro c"></div><div class="aros-num"><p>03</p></div></div>
 <img class="logos" src="assets/aliados-blanco.png" alt="Nestlé, Plan Nescafé, Jóvenes Caficultores y Fundación COHONDUCAFÉ">
 <p class="tag-der">Máster Curso en Caficultura 2026</p>
@@ -316,18 +323,9 @@ h1, h2, h3 { font-family: 'Nunito', 'Segoe UI', Arial, sans-serif; }
 <div class="s-quien ap d3"><p class="s-nombre">Equipo organizador</p><p class="s-rol">Proyección del video</p></div>
 <aside>10 minutos. Tener el video abierto y probado antes del acto (audio y pantalla compartida con sonido).</aside>
 </section>
-<section data-n="9" id="intro" class="osc slide-video" style="background:#000000;padding:0">
+<section data-n="10" id="intro" class="osc slide-video" style="background:#000000;padding:0">
 <video id="vid" class="video-full" src="assets/video-clausura.mp4" poster="assets/video-portada.jpg" preload="auto" playsinline></video>
 <button id="vid-play" class="vid-play" type="button" aria-label="Reproducir video"><svg viewBox="0 0 120 120" width="160" height="160" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="rgba(7,42,21,.72)" stroke="#A9D63F" stroke-width="4"/><path d="M48 36 L88 60 L48 84 Z" fill="#FBF7F0"/></svg></button>
-</section>
-<section data-n="10" id="cierre" class="osc">
-<div class="aros" style="top:250px;left:1240px"><div class="aro"></div><div class="aro b"></div><div class="aro c"></div><div class="aros-num"><p>04</p></div></div>
-<img class="logos" src="assets/aliados-blanco.png" alt="Nestlé, Plan Nescafé, Jóvenes Caficultores y Fundación COHONDUCAFÉ">
-<p class="tag-der">Máster Curso en Caficultura 2026</p>
-<h2 class="s-titulo ap d1">Palabras de agradecimiento general</h2>
-<div class="s-linea"></div>
-<div class="s-quien ap d3"><p class="s-nombre">Maestro de ceremonias</p><p class="s-rol">Gracias a estudiantes, docentes, Nestlé y Fundación COHONDUCAFÉ</p></div>
-<aside>5 minutos. Agradecer a todos los participantes y cerrar el acto.</aside>
 </section>
 <section data-n="11" id="mensaje">
 <img class="logos" src="assets/aliados-color.png" alt="Nestlé, Plan Nescafé, Jóvenes Caficultores y Fundación COHONDUCAFÉ">
@@ -398,6 +396,7 @@ h1, h2, h3 { font-family: 'Nunito', 'Segoe UI', Arial, sans-serif; }
   let t; function mostrar(){barra.classList.add('visible');document.body.style.cursor='';clearTimeout(t);t=setTimeout(()=>{barra.classList.remove('visible');document.body.style.cursor='none';},2500);}
   addEventListener('mousemove',mostrar); mostrar();
   const h=parseInt(location.hash.slice(1),10); show(isNaN(h)?0:h-1);
+  addEventListener('hashchange',()=>{const n=parseInt(location.hash.slice(1),10); if(!isNaN(n)) show(n-1);});
 })();
 </script>
 </body>
